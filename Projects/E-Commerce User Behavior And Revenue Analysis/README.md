@@ -45,7 +45,7 @@ Provides an overview of overall business performance through key KPIs, revenue s
 
 ### Page 2: Sales & Product Analysis
 
-![Sales and Product Dashboard](images/page2_sales_product.png)
+<img width="1152" src="https://raw.githubusercontent.com/datascishubham/data-analyst-projects/0be01e04a1fa6be276ec13e2c84773681097c966/Projects/E-Commerce%20User%20Behavior%20And%20Revenue%20Analysis/dashbords/Page%202%3A-%20Sales%20%26%20Prodcut/Page%202-%20Sales%20%26%20Product.png" />
 
 Analyzes revenue and profitability across brands, customer age groups, countries, order statuses, and monthly sales trends.
 
@@ -58,7 +58,7 @@ Analyzes revenue and profitability across brands, customer age groups, countries
 
 ### Page 3: Funnel Analysis
 
-![Funnel Dashboard](images/page3_funnel.png)
+<img width="1152" src="https://raw.githubusercontent.com/datascishubham/data-analyst-projects/0be01e04a1fa6be276ec13e2c84773681097c966/Projects/E-Commerce%20User%20Behavior%20And%20Revenue%20Analysis/dashbords/Page%203%3A-Funnel/Page%203-%20Funnel.png" />
 
 Examines customer purchasing behavior and identifies conversion opportunities across the product, cart, and purchase stages.
 
@@ -70,7 +70,7 @@ Examines customer purchasing behavior and identifies conversion opportunities ac
 
 ### Page 4: Retention & RFM Analysis
 
-![Retention and RFM Dashboard](images/page4_retention_rfm.png)
+<img width="1152" src="https://raw.githubusercontent.com/datascishubham/data-analyst-projects/0be01e04a1fa6be276ec13e2c84773681097c966/Projects/E-Commerce%20User%20Behavior%20And%20Revenue%20Analysis/dashbords/Page%204%3A-%20Retention%20%26%20RFM/Page%204%20-%20Retention%20%26%20RFM.png" />
 
 Analyzes customer retention using cohort analysis and identifies valuable customer groups through RFM segmentation.
 
@@ -156,32 +156,31 @@ Cohort analysis indicates a sharp decline in customer retention after the first 
 ## Project Structure
 
 ```text
-thelook-ecommerce-analytics/
+
+E-Commerce User Behavior And Revenue Analysis/
 │
-├── sql_queries/
-│   ├── 01_data_exploration.sql
-│   ├── 02_data_quality.sql
-│   ├── 03_revenue_analysis.sql
-│   ├── 04_sales_product_analysis.sql
-│   ├── 05_customer_analysis.sql
-│   ├── 06_funnel_analysis.sql
-│   ├── 07_cohort_retention.sql
-│   └── 08_rfm_segmentation.sql
+├── dashboards/
+│   ├── Page 1:- Executive Summary/
+│   ├── Page 2:- Sales & Prodcut/
+│   ├── Page 3:-Funnel/
+│   └── Page 4:- Retention & RFM/
 │
-├── dashboard/
-│   ├── thelook_ecommerce_dashboard.pbix
-│   └── screenshots/
-│       ├── page1_executive_summary.png
-│       ├── page2_sales_product.png
-│       ├── page3_funnel.png
-│       └── page4_retention_rfm.png
+├── data/
 │
 ├── images/
 │
-├── documentation/
-│   └── data_dictionary.md
+├── python/
+│
+├── sql_queries/
+│   ├── README.md
+│   ├── cohort analysis.sql
+│   ├── customer segmentation and r...
+│   ├── data quality and cleaning .sql
+│   ├── funnel analysis.sql
+│   └── revenue analysi.sql
 │
 └── README.md
+
 ```
 
 ---
@@ -238,6 +237,6 @@ Key features:
 
 **Shubham Kumar**
 
-GitHub: [Add Your GitHub Profile Link](#)  
-LinkedIn: [Add Your LinkedIn Profile Link](#)  
+GitHub: [https://github.com/datascishubham](#)  
+LinkedIn: [https://www.linkedin.com/in/shubham-kumar-5488a8267/](#)  
 Power BI Dashboard: [Add Your Dashboard Link](#)
