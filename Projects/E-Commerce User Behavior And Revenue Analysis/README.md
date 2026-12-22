@@ -237,6 +237,6 @@ Key features:
 
 **Shubham Kumar**
 
-GitHub: [https://github.com/datascishubham](#)  
+GitHub: [https://github.com/datacraft-shubh](#)  
 LinkedIn: [https://www.linkedin.com/in/shubham-kumar-5488a8267/](#)  
 Power BI Dashboard: [Add Your Dashboard Link](#)
