@@ -32,7 +32,7 @@ The Power BI dashboard is divided into four interactive pages, each focusing on 
 
 ### Page 1: Executive Summary
 
-![Executive Summary]("C:\Users\shubh\OneDrive\Pictures\Screenshots\Page 1- Executive Summary.png")
+![Executive Summary](images/Page%201-%20Executive%20Summary.png)
 
 Provides an overview of overall business performance through key KPIs, revenue segmentation, customer acquisition channels, and funnel performance.
 
